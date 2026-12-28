@@ -505,15 +505,6 @@ footer::after{content:"NAGOYA EDIT";display:block;text-align:center;font-family:
 .band-navy .rank-thumb::after{border-color:rgba(232,217,184,.28)}
 .band-navy .rank-thumb span{color:#c9cdd6}
 
-/* 4. area map icons */
-.area-hd{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);
-  padding-bottom:12px;margin-bottom:14px}
-.area-hd h4{border-bottom:none;padding-bottom:0;margin-bottom:0}
-.area-hd h4::before{display:none}
-.area-map{width:92px;height:auto;flex:none;overflow:visible}
-.area-map .rg{fill:#e9dfc9;stroke:#a89368;stroke-width:1.1;stroke-linejoin:round}
-.area-map .side{fill:var(--navy2);stroke:var(--navy2);stroke-width:1.1;stroke-linejoin:round}
-.area-map .top{fill:var(--gold);stroke:#7d6435;stroke-width:1.1;stroke-linejoin:round}
 
 /* 5. footer kanji as rounded buttons */
 .ft-kanji{flex-wrap:wrap;gap:10px;max-width:300px}
@@ -550,7 +541,6 @@ footer::after{content:"NAGOYA EDIT";display:block;text-align:center;font-family:
   .spine .k{font-size:36px}
   .rank-item{grid-template-columns:40px 68px 1fr;gap:12px}
   .rank-item .no{font-size:38px}
-  .area-map{width:76px}
 }
 @media (prefers-reduced-motion:reduce){.drawer.open{animation:none}.burger i{transition:none}}
 
@@ -1373,7 +1363,7 @@ header .search-panel,header .drawer{color:var(--sumi)}
   <section class="blk" id="area"><div class="wrap">
     <div class="sec-hd"><h2>エリアで探す</h2><span class="en">AREA</span></div>
     <div class="area-grid">
-      <div><div class="area-hd"><svg class="area-map" viewBox="3 -1 108 101" role="img" aria-label="愛知県の地図（名古屋）"><path class="rg" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="rg" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="rg" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="rg" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><path class="rg" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><ellipse class="rg" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="rg" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="side" transform="translate(0 0)" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><path class="side" transform="translate(0 -1.27)" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><path class="side" transform="translate(0 -2.53)" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><path class="top" transform="translate(0 -3.8)" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/></svg><h4>名古屋</h4></div><ul>
+      <div><h4>名古屋</h4><ul>
         <li><a href="#" data-dummy>千種区・覚王山</a><span>18</span></li>
         <li><a href="#" data-dummy>東区・徳川</a><span>12</span></li>
         <li><a href="#" data-dummy>中区・栄／大須</a><span>26</span></li>
@@ -1381,21 +1371,21 @@ header .search-panel,header .drawer{color:var(--sumi)}
         <li><a href="#" data-dummy>瑞穂区・天白区</a><span>11</span></li>
         <li><a href="#" data-dummy>名東区・星ヶ丘</a><span>14</span></li>
       </ul></div>
-      <div><div class="area-hd"><svg class="area-map" viewBox="3 -1 108 101" role="img" aria-label="愛知県の地図（尾張）"><path class="rg" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="rg" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="rg" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="rg" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><path class="rg" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><ellipse class="rg" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="rg" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="side" transform="translate(0 0)" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="side" transform="translate(0 -1.27)" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="side" transform="translate(0 -2.53)" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="top" transform="translate(0 -3.8)" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="rg" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/></svg><h4>尾張</h4></div><ul>
+      <div><h4>尾張</h4><ul>
         <li><a href="#" data-dummy>瀬戸市</a><span>16</span></li>
         <li><a href="#" data-dummy>犬山市</a><span>10</span></li>
         <li><a href="#" data-dummy>一宮市</a><span>8</span></li>
         <li><a href="#" data-dummy>春日井市・小牧市</a><span>7</span></li>
         <li><a href="#" data-dummy>日進市・長久手市</a><span>13</span></li>
       </ul></div>
-      <div><div class="area-hd"><svg class="area-map" viewBox="3 -1 108 101" role="img" aria-label="愛知県の地図（三河）"><path class="rg" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="rg" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="rg" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="rg" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><path class="rg" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><ellipse class="rg" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="rg" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="side" transform="translate(0 0)" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="side" transform="translate(0 -1.27)" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="side" transform="translate(0 -2.53)" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="top" transform="translate(0 -3.8)" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="rg" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/></svg><h4>三河</h4></div><ul>
+      <div><h4>三河</h4><ul>
         <li><a href="#" data-dummy>岡崎市</a><span>15</span></li>
         <li><a href="#" data-dummy>豊田市</a><span>9</span></li>
         <li><a href="#" data-dummy>蒲郡市・西浦温泉</a><span>11</span></li>
         <li><a href="#" data-dummy>豊橋市</a><span>8</span></li>
         <li><a href="#" data-dummy>安城市・刈谷市</a><span>6</span></li>
       </ul></div>
-      <div><div class="area-hd"><svg class="area-map" viewBox="3 -1 108 101" role="img" aria-label="愛知県の地図（知多・渥美）"><path class="rg" d="M7 19 L9 13 L15 11 L20 10 L24 6 L28 8 L31 12 L37 14 L42 17 L46 20 L43 28 L43 36 L45 45 L41 54 L36 55 L29 50 L22 47 L19 45 L15 42 L10 38 L7 33 L6 26 Z"/><path class="rg" d="M46 20 L52 15 L59 12 L67 13 L74 17 L82 20 L91 23 L99 26 L105 30 L108 35 L105 41 L100 46 L96 53 L91 61 L86 69 L81 75 L77 83 L70 76 L64 71 L58 69 L52 67 L46 66 L42 62 L41 54 L45 45 L43 36 L43 28 Z"/><path class="rg" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="rg" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><path class="rg" d="M16 32 L19 28 L24 28 L28 30 L30 35 L28 40 L23 43 L18 42 L14 38 L14 34 Z"/><ellipse class="rg" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="rg" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="side" transform="translate(0 0)" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="side" transform="translate(0 0)" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><ellipse class="side" transform="translate(0 0)" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="side" transform="translate(0 0)" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="side" transform="translate(0 -1.27)" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="side" transform="translate(0 -1.27)" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><ellipse class="side" transform="translate(0 -1.27)" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="side" transform="translate(0 -1.27)" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="side" transform="translate(0 -2.53)" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="side" transform="translate(0 -2.53)" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><ellipse class="side" transform="translate(0 -2.53)" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="side" transform="translate(0 -2.53)" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/><path class="top" transform="translate(0 -3.8)" d="M22 47 L29 50 L36 55 L37 62 L36 70 L35 78 L32 84 L29 84 L26 77 L24 68 L23 58 L22 50 Z"/><path class="top" transform="translate(0 -3.8)" d="M70 76 L77 83 L70 87 L60 90 L50 92 L42 95 L37 97 L36 92 L42 87 L52 84 L62 81 Z"/><ellipse class="top" transform="translate(0 -3.8)" cx="35" cy="89" rx="2.1" ry="1.5"/><ellipse class="top" transform="translate(0 -3.8)" cx="39.5" cy="87.5" rx="1.7" ry="1.2"/></svg><h4>知多・渥美</h4></div><ul>
+      <div><h4>知多・渥美</h4><ul>
         <li><a href="#" data-dummy>常滑市</a><span>12</span></li>
         <li><a href="#" data-dummy>半田市</a><span>9</span></li>
         <li><a href="#" data-dummy>知多市・東海市</a><span>5</span></li>
